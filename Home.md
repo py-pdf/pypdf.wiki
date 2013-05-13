@@ -1,0 +1,1 @@
+Welcome to the PyPDF2 wiki!
