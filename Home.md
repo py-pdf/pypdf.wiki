@@ -1,6 +1,6 @@
 ### Welcome to the **PyPDF2** wiki!
 
---Currently under construction--
+--Under construction--
 
 Current PyPDF2 version: 1.16
 
