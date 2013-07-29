@@ -5,7 +5,7 @@
 Current PyPDF2 version: 1.17
 
 
-[about PyPDF2](http://knowah.github.io/PyPDF2/)
+[about PyPDF2](http://mstamy2.github.io/PyPDF2/)
 
 
 
