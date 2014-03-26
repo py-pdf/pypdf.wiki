@@ -1,9 +1,7 @@
 ### Welcome to the **PyPDF2** wiki!
 
---Under construction--
-
-Current PyPDF2 version: 1.18
-
+Latest official PyPDF2 release: 1.20
+[PyPI](https://pypi.python.org/pypi/PyPDF2)
 
 [Home page for the PyPDF2 project](http://mstamy2.github.io/PyPDF2/)
 
